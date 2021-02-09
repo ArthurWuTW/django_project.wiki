@@ -19,3 +19,5 @@ postgres=# ALTER ROLE myprojectuser SET timezone TO 'UTC';
 postgres=# GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;
 
 ```
+## Copy the postgresql files to custom directory
+See [Readme](https://github.com/ArthurWuTW/django_project/blob/master/data_directory/README.MD)
